@@ -1,0 +1,203 @@
+<?xml version='1.0' encoding='utf-8'?>
+<propertyList date="2025-01-15-10:30:00" username="sample_agency" password="sample_password">
+  <residential status="current" modTime="2025-01-15-10:30:00">
+    <agentID>SAMPLE001</agentID>
+    <uniqueID>sample-listing-001-abc123</uniqueID>
+    <listingAgent id="1">
+      <name>John Smith</name>
+      <telephone type="mobile">+1 555 123 4567</telephone>
+      <telephone type="BH">+1 555 987 6543</telephone>
+      <telephone type="AH" />
+      <email>john.smith@sampleagency.com</email>
+    </listingAgent>
+    <listingAgent id="2">
+      <name>Jane Doe</name>
+      <telephone type="mobile">+1 555 234 5678</telephone>
+      <telephone type="BH" />
+      <telephone type="AH" />
+      <email>jane.doe@sampleagency.com</email>
+    </listingAgent>
+    <listingAgent id="3" />
+    <listingAgent id="4" />
+    <address display="yes">
+      <street>123 Palm Avenue, Sunset District</street>
+      <suburb display="yes">Oceanview</suburb>
+      <country>Fiji</country>
+    </address>
+    <category name="House" />
+    <headline>Stunning Oceanfront Family Home</headline>
+    <description>Discover your dream home in this beautifully designed oceanfront property. 
+
+This spacious 4-bedroom, 3-bathroom residence offers breathtaking views of the Pacific Ocean from nearly every room. The open-plan living area flows seamlessly onto a large covered terrace, perfect for entertaining or simply enjoying the tropical sunsets.
+
+The modern kitchen features high-end appliances, stone countertops, and a generous breakfast bar. The master suite includes a private balcony, walk-in closet, and luxurious ensuite bathroom with ocean views.
+
+Set on a generous 2,500 sqm plot with landscaped tropical gardens, the property includes a sparkling infinity pool, outdoor dining area, and direct beach access. A double garage and separate staff quarters complete this exceptional offering.
+
+Located just 15 minutes from the international airport and 10 minutes from the town center, this is the perfect blend of privacy and convenience. Contact us today to arrange your private viewing.</description>
+    <authority value="exclusive" />
+    <underOffer value="no" />
+    <price display="yes">950000</price>
+    <priceView>USD 950,000</priceView>
+    <municipality>Oceanview District</municipality>
+    <features>
+      <bedrooms>4</bedrooms>
+      <bathrooms>3</bathrooms>
+      <garages>2</garages>
+      <carports>1</carports>
+      <ensuite>1</ensuite>
+      <openSpaces>2</openSpaces>
+      <study>yes</study>
+      <dishwasher>yes</dishwasher>
+      <builtInRobes>yes</builtInRobes>
+      <rumpusRoom>false</rumpusRoom>
+      <broadband>yes</broadband>
+      <payTV>yes</payTV>
+      <airConditioning>yes</airConditioning>
+      <alarmSystem>yes</alarmSystem>
+      <vacuumSystem>no</vacuumSystem>
+      <intercom>yes</intercom>
+      <tennisCourt>no</tennisCourt>
+      <balcony>yes</balcony>
+      <openFirePlace>no</openFirePlace>
+      <poolInGround>1</poolInGround>
+      <poolAboveGround>0</poolAboveGround>
+      <insideSpa>0</insideSpa>
+      <outsideSpa>1</outsideSpa>
+      <toilets>4</toilets>
+      <livingAreas>2</livingAreas>
+      <outdoorEnt>true</outdoorEnt>
+      <fullyFenced>true</fullyFenced>
+      <remoteGarage>true</remoteGarage>
+      <gym>false</gym>
+      <otherFeatures>Ocean views, Direct beach access, Infinity pool, Tropical gardens, Staff quarters</otherFeatures>
+    </features>
+    <landDetails>
+      <area unit="squareMeter">2500</area>
+      <frontage unit="meter">50</frontage>
+    </landDetails>
+    <buildingDetails>
+      <area unit="squareMeter">320</area>
+      <energyRating>5</energyRating>
+    </buildingDetails>
+    <inspectionTimes>
+      <inspection>Saturday 10:00am - 12:00pm</inspection>
+    </inspectionTimes>
+    <videoLink href="https://example.com/property-tour-video" />
+    <externalLink href="https://example.com/virtual-tour" />
+    <externalLink href="" />
+    <newConstruction>false</newConstruction>
+    <images>
+      <img id="m" url="https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=1920" format="jpg" modTime="2025-01-15-10:30:00" />
+      <img id="a" url="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1920" format="jpg" modTime="2025-01-15-10:30:00" />
+      <img id="b" url="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=1920" format="jpg" modTime="2025-01-15-10:30:00" />
+      <img id="c" url="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=1920" format="jpg" modTime="2025-01-15-10:30:00" />
+      <img id="d" url="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1920" format="jpg" modTime="2025-01-15-10:30:00" />
+      <img id="e" modTime="2025-01-15-10:30:00" />
+      <img id="f" modTime="2025-01-15-10:30:00" />
+    </images>
+    <objects>
+      <floorplan id="1" url="https://example.com/floorplan1.pdf" modTime="2025-01-15-10:30:00" />
+      <floorplan id="2" modTime="2025-01-15-10:30:00" />
+      <document id="1" modTime="2025-01-15-10:30:00" />
+    </objects>
+  </residential>
+
+  <residential status="current" modTime="2025-01-15-10:30:00">
+    <agentID>SAMPLE001</agentID>
+    <uniqueID>sample-listing-002-def456</uniqueID>
+    <listingAgent id="1">
+      <name>John Smith</name>
+      <telephone type="mobile">+1 555 123 4567</telephone>
+      <telephone type="BH">+1 555 987 6543</telephone>
+      <telephone type="AH" />
+      <email>john.smith@sampleagency.com</email>
+    </listingAgent>
+    <listingAgent id="2" />
+    <listingAgent id="3" />
+    <listingAgent id="4" />
+    <address display="yes">
+      <street>45 Coconut Grove Road</street>
+      <suburb display="yes">Harbor Bay</suburb>
+      <country>Vanuatu</country>
+    </address>
+    <category name="House" />
+    <headline>Modern Island Living at Its Best</headline>
+    <description>Welcome to this contemporary island retreat, perfectly positioned in the sought-after Harbor Bay neighborhood.
+
+This modern 3-bedroom, 2-bathroom home offers an exceptional lifestyle for families or investors. The thoughtfully designed floor plan maximizes natural light and cross-ventilation, with high ceilings throughout creating an airy, spacious feel.
+
+The heart of the home is the chef's kitchen with quality appliances, soft-close cabinetry, and views to the covered outdoor entertaining area. The master bedroom features a walk-in robe and ensuite with rainfall shower.
+
+Outside, you'll find a low-maintenance tropical garden, covered carport for two vehicles, and a generous lawn area perfect for children or future pool installation. The property is fully fenced for privacy and security.
+
+Located just 5 minutes from local shops, schools, and the marina, this home offers the perfect balance of island tranquility and modern convenience. An excellent opportunity for owner-occupiers or as a holiday rental investment.
+
+Contact our team today for more information or to book your inspection.</description>
+    <authority value="exclusive" />
+    <underOffer value="no" />
+    <price display="yes">425000</price>
+    <priceView>USD 425,000</priceView>
+    <municipality>Harbor Bay Municipality</municipality>
+    <features>
+      <bedrooms>3</bedrooms>
+      <bathrooms>2</bathrooms>
+      <garages>0</garages>
+      <carports>2</carports>
+      <ensuite>1</ensuite>
+      <openSpaces>1</openSpaces>
+      <study>no</study>
+      <dishwasher>yes</dishwasher>
+      <builtInRobes>yes</builtInRobes>
+      <rumpusRoom>false</rumpusRoom>
+      <broadband>yes</broadband>
+      <payTV>no</payTV>
+      <airConditioning>yes</airConditioning>
+      <alarmSystem>no</alarmSystem>
+      <vacuumSystem>no</vacuumSystem>
+      <intercom>no</intercom>
+      <tennisCourt>no</tennisCourt>
+      <balcony>yes</balcony>
+      <openFirePlace>no</openFirePlace>
+      <poolInGround>0</poolInGround>
+      <poolAboveGround>0</poolAboveGround>
+      <insideSpa>0</insideSpa>
+      <outsideSpa>0</outsideSpa>
+      <toilets>2</toilets>
+      <livingAreas>1</livingAreas>
+      <outdoorEnt>true</outdoorEnt>
+      <fullyFenced>true</fullyFenced>
+      <remoteGarage>false</remoteGarage>
+      <gym>false</gym>
+      <otherFeatures>Close to shops, schools, marina, Modern design, Low maintenance</otherFeatures>
+    </features>
+    <landDetails>
+      <area unit="squareMeter">1200</area>
+      <frontage unit="meter">25</frontage>
+    </landDetails>
+    <buildingDetails>
+      <area unit="squareMeter">180</area>
+      <energyRating>4</energyRating>
+    </buildingDetails>
+    <inspectionTimes>
+      <inspection>By appointment</inspection>
+    </inspectionTimes>
+    <videoLink href="" />
+    <externalLink href="" />
+    <externalLink href="" />
+    <newConstruction>true</newConstruction>
+    <images>
+      <img id="m" url="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=1920" format="jpg" modTime="2025-01-15-10:30:00" />
+      <img id="a" url="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=1920" format="jpg" modTime="2025-01-15-10:30:00" />
+      <img id="b" url="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1920" format="jpg" modTime="2025-01-15-10:30:00" />
+      <img id="c" url="https://images.unsplash.com/photo-1600573472592-401b489a3cdc?w=1920" format="jpg" modTime="2025-01-15-10:30:00" />
+      <img id="d" modTime="2025-01-15-10:30:00" />
+      <img id="e" modTime="2025-01-15-10:30:00" />
+    </images>
+    <objects>
+      <floorplan id="1" modTime="2025-01-15-10:30:00" />
+      <floorplan id="2" modTime="2025-01-15-10:30:00" />
+      <document id="1" modTime="2025-01-15-10:30:00" />
+    </objects>
+  </residential>
+</propertyList>

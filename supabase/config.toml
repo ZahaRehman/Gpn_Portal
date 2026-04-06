@@ -1,0 +1,60 @@
+project_id = "sahgcaxuhpcuxnnjkdjm"
+
+[functions.create-payment-session]
+
+[functions.create-setup-intent]
+
+[functions.check-subscription]
+
+[functions.customer-portal]
+
+[functions.create-checkout]
+
+[functions.make-payment]
+
+[functions.get-payment-details]
+
+[functions.get-transaction-history]
+
+[functions.get-listings-count]
+
+[functions.get-listing-details]
+
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.delete-upload-file]
+
+[functions.get-sftp-host]
+
+[functions.check-auth-details]
+
+[functions.send-upload-confirmation]
+
+[functions.update-listing-content]
+verify_jwt = false
+
+[functions.update-listing-content-agency]
+verify_jwt = false
+
+[functions.delete-listing]
+
+[functions.calculate-billing-preview]
+
+[functions.create-billing-cycle]
+verify_jwt = false
+
+[functions.handle-payment-failure]
+verify_jwt = false
+
+[functions.billing-run]
+verify_jwt = false
+
+[functions.remove-listings-after-grace]
+verify_jwt = false
+
+[functions.send-grace-reminders]
+verify_jwt = false
+
+[functions.activate-billing-on-first-active-listing]
+verify_jwt = false
